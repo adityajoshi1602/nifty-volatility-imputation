@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IPYNB tracking files
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local configuration / Logs
+*.log
+.DS_Store
+
+# Large datasets or outputs (Optional: uncomment if dataset files exceed 50MB)
+data/filled_dataset.csv
+data/submission.csv
+
